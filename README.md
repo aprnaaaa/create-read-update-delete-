@@ -1,72 +1,54 @@
-# 🏫 School Management System (Django)
+ Features
+ Student Management
 
-A simple and clean School Management System built using **Django**, where users can:
+Add new students
 
-- Register & Login
-- Add Students
-- Update Students
-- Delete Students
-- View Students List
-- Manage Classrooms
-- Assign each student to a classroom
+Edit student details
 
-This project is fully responsive and uses **Bootstrap 5** for modern UI.
+Delete students
 
----
+View all students in a table
 
-## 🚀 Features
+Assign each student to a classroom
 
-### 👨‍🎓 Student Management
-- Add new students  
-- Edit student details  
-- Delete students  
-- List all students in a table  
-- Assign classroom to students  
+ Classroom Management
 
-### 🏫 Classroom Management
-- Add classrooms  
-- Edit classrooms  
-- Delete classrooms  
-- List all classrooms  
+Add classrooms
 
-### 🔐 Authentication
-- User Registration  
-- User Login  
-- User Logout  
+Edit classrooms
 
----
+Delete classrooms
 
-## 📂 Project Structure
+View all classrooms
 
+ User Authentication
+
+User Registration
+
+Login
+
+Logout
+
+ Technologies Used
+
+Python 3
+
+Django
+
+Bootstrap 5
 
 
+
+
+
+ Project Structure
 school_project/
 │── manage.py
-│── school_project/ # Main project folder
-│── students/ # App for students & classrooms
-│ │── models.py
-│ │── views.py
-│ │── forms.py
-│ │── urls.py
-│ │── templates/
-│── templates/ # HTML templates
-
-
-
-## 🛠️ Technologies Used
-
-- Python 3  
-- Django (latest)  
-- Bootstrap 5  
-- SQLite (default database)  
-
-
-
-
-
-Visit the app at:
-
-👉 http://127.0.0.1:8000/
-
-
-
+│── school_project/       # Main Django project folder
+│── students/             # App: students & classrooms
+│   │── models.py
+│   │── views.py
+│   │── forms.py
+│   │── urls.py
+│   │── templates/
+│── templates/            # Base HTML templates
